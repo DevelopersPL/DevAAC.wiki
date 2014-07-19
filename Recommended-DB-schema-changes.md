@@ -1,5 +1,3 @@
-DevAAC by developers.pl for [TFS 1.0](https://github.com/otland/forgottenserver)
-=====
 Changes against [schema.sql](https://github.com/otland/forgottenserver/blob/master/schema.sql):
 
 * Create ```towns``` table that is synchronized with towns from the map on each TFS start.
