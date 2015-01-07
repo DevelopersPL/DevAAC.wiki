@@ -23,6 +23,10 @@ server {
                 fastcgi_read_timeout 10s;       # default of 60s is just too long
         }
 
-        try_files $uri $uri/ /index.php?$args;
+        location /api {
+                try_files $uri $uri/ /index.php?$args;
+        }
+        
+        try_files $uri $uri/ /index.html;
 }
 ```
